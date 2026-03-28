@@ -1,0 +1,49 @@
+# --- Python/Django ---
+*.py[cod]
+*$py.class
+__pycache__/
+.Python
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+
+# --- Ambientes Virtuais ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# --- Arquivos de Ambiente (Segredos) ---
+.env
+.flaskenv
+
+# --- Estáticos e Mídia ---
+# Geralmente não queremos versionar arquivos enviados por usuários ou coletados
+/static/
+/staticfiles/
+/media/
+
+# --- Logs e Dados ---
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Testes e Cobertura ---
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
