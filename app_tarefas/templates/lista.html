@@ -1,0 +1,26 @@
+<h1>Aplicativo de Tarefas</h1>
+<hr>
+
+<br>
+<h3>Adicionar Nova Tarefa: </h3>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="novo_titulo" required>
+    <button type="submit">Salvar</button>
+</form>
+
+<ul>
+    {% for item in tarefas %}
+    <li>
+        <strong>{{ item.titulo }}</strong>
+        {% if item.concluida %}
+            <span style="color: green;">(Finalizada)</span>
+        {% else %}
+            <span style="color: orange;">(Pendente)</span>
+
+            <a href="/concluir/{{ item.id }}">[Marcar como Feita]</a>
+            <a href="/deletar/{{ item.id }}">[X Apagar]</a>
+        {% endif %}
+    </li>
+    {% endfor %}
+</ul>
